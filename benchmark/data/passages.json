@@ -1,0 +1,647 @@
+[
+  {
+    "id": "H01",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "party",
+        "doc": "89632",
+        "from": [
+          53,
+          223
+        ],
+        "to": [
+          53,
+          325
+        ],
+        "sha256": "3b268ae209dcdfe9ebfdb8417ba4cb83ebc0de9e3a5186f528fe83352c553170"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "89632",
+        "from": [
+          54,
+          136
+        ],
+        "to": [
+          54,
+          564
+        ],
+        "sha256": "8be2bef3a5e0e3585c5ba864f55060ba4c195f83f88f3cb398b20c73e2b564c3"
+      },
+      {
+        "id": "P3",
+        "role": "court",
+        "doc": "89632",
+        "from": [
+          54,
+          564
+        ],
+        "to": [
+          54,
+          709
+        ],
+        "sha256": "909bf74995e6cceb166dc8831137e5fb278b759d81f0cb3acb56e79515adeab6"
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "court",
+        "doc": "89632",
+        "from": [
+          53,
+          469
+        ],
+        "to": [
+          53,
+          631
+        ],
+        "sha256": "0ad1ed760b745e1c7497d8d7180dd9c4f8301472916125be3401b991623ad5ac"
+      },
+      {
+        "id": "P2",
+        "role": "party",
+        "doc": "89632",
+        "from": [
+          53,
+          690
+        ],
+        "to": [
+          53,
+          756
+        ],
+        "sha256": "e260257b29dc4e32ec8ff4f82968499989de7b8e1d84e69ed30f986dfb76fc95"
+      },
+      {
+        "id": "P3",
+        "role": "court",
+        "doc": "89632",
+        "from": [
+          53,
+          756
+        ],
+        "to": [
+          54,
+          114
+        ],
+        "sha256": "fec8ac036134abd4e8be9eb53a33e181912367e50718bdb51a2506aca7e185c6"
+      }
+    ]
+  },
+  {
+    "id": "H03",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "court",
+        "doc": "90223",
+        "from": [
+          41,
+          407
+        ],
+        "to": [
+          41,
+          706
+        ],
+        "sha256": "a9fca57fd4db0fdb7ef6aaeaa7b18867dd0201ececc6af28dbefa8d96282da4f"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "90223",
+        "from": [
+          42,
+          147
+        ],
+        "to": [
+          42,
+          454
+        ],
+        "sha256": "3c1a83039ea0ff7c78ffb08dd27691627ea92e4dac1efd10585c6a6c5685657e"
+      },
+      {
+        "id": "P3",
+        "role": "court",
+        "doc": "90223",
+        "from": [
+          42,
+          454
+        ],
+        "to": [
+          42,
+          624
+        ],
+        "sha256": "27c42061b4a7f217752c72ec8ac35ee0be1f7c9ea410e6624ee734fe87503146"
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "court",
+        "doc": "88242",
+        "from": [
+          65,
+          188
+        ],
+        "to": [
+          65,
+          520
+        ],
+        "sha256": "fa6af1266c292c35a643e4099d39ae392519ffbd18a4704dcca2043c02120afa"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "88242",
+        "from": [
+          66,
+          225
+        ],
+        "to": [
+          66,
+          384
+        ],
+        "sha256": "7bbc4ad4da2d6ec87600877907e5553099155f64a4818f7092df9071c375186e"
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "court",
+        "doc": "88242",
+        "from": [
+          65,
+          679
+        ],
+        "to": [
+          65,
+          789
+        ],
+        "sha256": "5bcb683c8d2d16d632c0224073c562d943bd816d686ab4a6bf10bda39f969a29"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "88242",
+        "from": [
+          65,
+          789
+        ],
+        "to": [
+          66,
+          138
+        ],
+        "sha256": "bad34e7e283d044dd54c718fa3aae6fd31bf3a0738e60a5e1fd20331dcd2a282"
+      },
+      {
+        "id": "P3",
+        "role": "court",
+        "doc": "88242",
+        "from": [
+          66,
+          138
+        ],
+        "to": [
+          66,
+          225
+        ],
+        "sha256": "ac2e17602194f0bc3bef656d23763240fe6866b3bc3e46858ea2e691ee4080aa"
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "facts",
+        "doc": "88242",
+        "from": [
+          62,
+          220
+        ],
+        "to": [
+          62,
+          319
+        ],
+        "sha256": "c81b4daad3b6c9f771ddc15f14168ae7fa451e28fd0a7467b235637b3dbeeafa"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "88242",
+        "from": [
+          63,
+          433
+        ],
+        "to": [
+          63,
+          555
+        ],
+        "sha256": "5b8658801e77b9d4becc4e4c2376ba6e273b437f95608537411346fdcf8171b7"
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "facts",
+        "doc": "82626",
+        "from": [
+          3,
+          294
+        ],
+        "to": [
+          3,
+          321
+        ],
+        "sha256": "90814c4c4da25c92da68a52b3cb53c54397ea709bccc24bb6bedebea8b404ec6"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "82626",
+        "from": [
+          3,
+          354
+        ],
+        "to": [
+          3,
+          511
+        ],
+        "sha256": "a83e53515ddb700d49652691721529c86b1df03278360c2ec18ca364b152c365"
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "court",
+        "doc": "51932",
+        "from": [
+          2,
+          221
+        ],
+        "to": [
+          2,
+          316
+        ],
+        "sha256": "35431fb8658c53238b6dcce5955664c0ad960060305666b78b13b4006eb5bd37"
+      }
+    ]
+  },
+  {
+    "id": "H09",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "party",
+        "doc": "51932",
+        "from": [
+          2,
+          194
+        ],
+        "to": [
+          2,
+          221
+        ],
+        "sha256": "ab7d84ab26ca60565d943017960e442fb8544233598efd259af303004bcc4b66"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "51932",
+        "from": [
+          2,
+          437
+        ],
+        "to": [
+          2,
+          519
+        ],
+        "sha256": "d48b259b73099cd517a1929b0e5aef4651b789b5b6cab35123ca56a00c869c36"
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "party",
+        "doc": "62396",
+        "from": [
+          1,
+          411
+        ],
+        "to": [
+          1,
+          490
+        ],
+        "sha256": "ffa7b8fdd7e0e96dec9e7270dc6ac39777a879c097f99c9917f7eb10aa634a4c"
+      },
+      {
+        "id": "P2",
+        "role": "party",
+        "doc": "62396",
+        "from": [
+          1,
+          490
+        ],
+        "to": [
+          1,
+          589
+        ],
+        "sha256": "634a46346352403332d8ad1fbd9e9524d5cedda0142486e6e8756375ea2cd30b"
+      },
+      {
+        "id": "P3",
+        "role": "court",
+        "doc": "62396",
+        "from": [
+          2,
+          254
+        ],
+        "to": [
+          2,
+          308
+        ],
+        "sha256": "b80c844447eaa8ae05847889f3fb7690bd48a94edadda9410767cc49b3897911"
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "facts",
+        "doc": "92441",
+        "from": [
+          2,
+          601
+        ],
+        "to": [
+          2,
+          679
+        ],
+        "sha256": "1d2a052086d7f5622fec195c5e215dae067c7f12cb7dffd79f587badc311b049"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "92441",
+        "from": [
+          3,
+          387
+        ],
+        "to": [
+          3,
+          584
+        ],
+        "sha256": "eabb491a802c40637e0d04c7aa3f14c3404ce1b83eb8e74d8ebee535c318e8c5"
+      },
+      {
+        "id": "P3",
+        "role": "court",
+        "doc": "92441",
+        "from": [
+          3,
+          584
+        ],
+        "to": [
+          3,
+          748
+        ],
+        "sha256": "59884a89c8809c756dc61f7178563869b5a0b5d888667555603e59aa97d38d4f"
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "court",
+        "doc": "90894",
+        "from": [
+          2,
+          192
+        ],
+        "to": [
+          2,
+          411
+        ],
+        "sha256": "1943067bbae061a99fa2a27659a0373f9cdc2aa04eef72bba188caa627a87c67"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "90894",
+        "from": [
+          2,
+          411
+        ],
+        "to": [
+          2,
+          524
+        ],
+        "sha256": "35f90c894ee8742910c4dc6aeee7ee09ade80f03eca14ec559ac65c5fd3c0180"
+      }
+    ]
+  },
+  {
+    "id": "H13",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "court",
+        "doc": "81993",
+        "from": [
+          10,
+          87
+        ],
+        "to": [
+          10,
+          143
+        ],
+        "sha256": "729ac5914d6f0834ef31acf63da21733d452c5ca3d04c956aa8a24daf6815789"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "81993",
+        "from": [
+          10,
+          264
+        ],
+        "to": [
+          10,
+          282
+        ],
+        "sha256": "bd6dbcf597ec99bf64019a9d121d2de4fbda007e53b28ef69d899ac154cdc79a"
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "court",
+        "doc": "77587",
+        "from": [
+          1,
+          180
+        ],
+        "to": [
+          1,
+          344
+        ],
+        "sha256": "2af34d17df1c67cd4ad8b7b7a924442749335916528cb67a4c2de045a3a02b24"
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "court",
+        "doc": "89272",
+        "from": [
+          125,
+          339
+        ],
+        "to": [
+          125,
+          515
+        ],
+        "sha256": "aae9634a1cddf40920d6c006f1f0e23ac7df4fc87037b1eced313b5e13f563ae"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "89272",
+        "from": [
+          125,
+          515
+        ],
+        "to": [
+          125,
+          610
+        ],
+        "sha256": "ca0d21c7f82b9d0345d1cba6d6ebe297b45a897b7387ee5ba590615e466649f1"
+      },
+      {
+        "id": "P3",
+        "role": "court",
+        "doc": "89272",
+        "from": [
+          125,
+          610
+        ],
+        "to": [
+          125,
+          641
+        ],
+        "sha256": "0f1eb776fcad84335735004acfc66406a7bd69b2192bd7abadc204dc6f514d30"
+      }
+    ]
+  },
+  {
+    "id": "H16",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "facts",
+        "doc": "82626",
+        "from": [
+          3,
+          294
+        ],
+        "to": [
+          3,
+          321
+        ],
+        "sha256": "90814c4c4da25c92da68a52b3cb53c54397ea709bccc24bb6bedebea8b404ec6"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "82626",
+        "from": [
+          4,
+          377
+        ],
+        "to": [
+          4,
+          473
+        ],
+        "sha256": "61e36dfed468f8b8fd742a6edd52a10cc71737f8056975e5e20ac8cd060c6356"
+      }
+    ]
+  },
+  {
+    "id": "H17",
+    "passages": [
+      {
+        "id": "P1",
+        "role": "party",
+        "doc": "89632",
+        "from": [
+          53,
+          690
+        ],
+        "to": [
+          53,
+          756
+        ],
+        "sha256": "e260257b29dc4e32ec8ff4f82968499989de7b8e1d84e69ed30f986dfb76fc95"
+      },
+      {
+        "id": "P2",
+        "role": "court",
+        "doc": "89632",
+        "from": [
+          53,
+          756
+        ],
+        "to": [
+          54,
+          114
+        ],
+        "sha256": "fec8ac036134abd4e8be9eb53a33e181912367e50718bdb51a2506aca7e185c6"
+      },
+      {
+        "id": "P3",
+        "role": "court",
+        "doc": "89632",
+        "from": [
+          54,
+          114
+        ],
+        "to": [
+          54,
+          136
+        ],
+        "sha256": "33b6de65df79f515f4fd72d9b9baeaead26a3803662178edb4b1e38b190e7b53"
+      }
+    ]
+  }
+]

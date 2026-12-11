@@ -1,0 +1,2009 @@
+{
+  "version": "1.0.0",
+  "families": 9,
+  "documents": 12,
+  "categories": {
+    "scope": "判断基準と適用範囲",
+    "inference": "事実からの推論",
+    "response": "主張への応答",
+    "grounding": "根拠の明示",
+    "conflict": "記述の矛盾"
+  },
+  "sourceTypes": {
+    "pair": "審級別の判決原文",
+    "recap": "上級審が記した原審理由",
+    "control": "本文内の対照"
+  },
+  "meta": {
+    "engine": "Handoku deterministic rules",
+    "engineVersion": "1.0.0",
+    "dataVersion": "1.0.0",
+    "engineFiles": {
+      "dist/audit.mjs": "e672cbc12d463546814804a4783ffaeb412644a3e54278a502ec0d2ed4c4d72a",
+      "dist/logic.mjs": "138c059790cc6d006e1d97d6bf0658449f826f4d398a80d027efce6c72f0bfeb",
+      "benchmark/run.mjs": "7079801d8866ed2c3d62602d7f6e40c91f42fe723abe3ba5432e9bc54c5d77cc",
+      "benchmark/score.mjs": "f852791ab81f12846b35f098890cecdef735736a255c8b142a41012b966a99c8"
+    },
+    "dataFiles": {
+      "benchmark/data/passages.json": "d0b319a4c7903b9fabe4dc8d119aadc9cfcd68066ee905e53cd462db80b8b296",
+      "benchmark/data/reference.json": "2bbb4261f986778c7e83068cc31f6d746af1e373a5f2d636b86a8d20a6ae4bc2",
+      "benchmark/data/sources.json": "3de4a23bc0e18629c66fa7591e64f629e8ce598445e7a1187325abe8f3e638cc"
+    },
+    "predictionSha256": "bef9d74eb1235b8192abde5b424a5339c771053881c490bf3223b9dbca0ba5b2"
+  },
+  "summary": {
+    "all": {
+      "triage": {
+        "n": 17,
+        "TP": 1,
+        "FP": 3,
+        "FN": 6,
+        "TN": 7,
+        "precision": 0.25,
+        "recall": 0.14285714285714285,
+        "f1": 0.18181818181818182,
+        "falsePositiveRate": 0.3
+      },
+      "typed": {
+        "n": 17,
+        "TP": 1,
+        "FP": 3,
+        "FN": 6,
+        "TN": 7,
+        "precision": 0.25,
+        "recall": 0.14285714285714285,
+        "f1": 0.18181818181818182,
+        "falsePositiveRate": 0.3
+      }
+    },
+    "appellate": {
+      "triage": {
+        "n": 14,
+        "TP": 1,
+        "FP": 0,
+        "FN": 6,
+        "TN": 7,
+        "precision": 1,
+        "recall": 0.14285714285714285,
+        "f1": 0.25,
+        "falsePositiveRate": 0
+      },
+      "typed": {
+        "n": 14,
+        "TP": 1,
+        "FP": 0,
+        "FN": 6,
+        "TN": 7,
+        "precision": 1,
+        "recall": 0.14285714285714285,
+        "f1": 0.25,
+        "falsePositiveRate": 0
+      }
+    },
+    "control": {
+      "triage": {
+        "n": 3,
+        "TP": 0,
+        "FP": 3,
+        "FN": 0,
+        "TN": 0,
+        "precision": 0,
+        "recall": null,
+        "f1": 0,
+        "falsePositiveRate": 1
+      },
+      "typed": {
+        "n": 3,
+        "TP": 0,
+        "FP": 3,
+        "FN": 0,
+        "TN": 0,
+        "precision": 0,
+        "recall": null,
+        "f1": 0,
+        "falsePositiveRate": 1
+      }
+    },
+    "pair": {
+      "triage": {
+        "n": 6,
+        "TP": 0,
+        "FP": 0,
+        "FN": 2,
+        "TN": 4,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "falsePositiveRate": 0
+      },
+      "typed": {
+        "n": 6,
+        "TP": 0,
+        "FP": 0,
+        "FN": 2,
+        "TN": 4,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "falsePositiveRate": 0
+      }
+    },
+    "recap": {
+      "triage": {
+        "n": 8,
+        "TP": 1,
+        "FP": 0,
+        "FN": 4,
+        "TN": 3,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.3333333333333333,
+        "falsePositiveRate": 0
+      },
+      "typed": {
+        "n": 8,
+        "TP": 1,
+        "FP": 0,
+        "FN": 4,
+        "TN": 3,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.3333333333333333,
+        "falsePositiveRate": 0
+      }
+    },
+    "dev": {
+      "triage": {
+        "n": 7,
+        "TP": 0,
+        "FP": 1,
+        "FN": 2,
+        "TN": 4,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "falsePositiveRate": 0.2
+      },
+      "typed": {
+        "n": 7,
+        "TP": 0,
+        "FP": 1,
+        "FN": 2,
+        "TN": 4,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "falsePositiveRate": 0.2
+      }
+    },
+    "eval": {
+      "triage": {
+        "n": 10,
+        "TP": 1,
+        "FP": 2,
+        "FN": 4,
+        "TN": 3,
+        "precision": 0.3333333333333333,
+        "recall": 0.2,
+        "f1": 0.25,
+        "falsePositiveRate": 0.4
+      },
+      "typed": {
+        "n": 10,
+        "TP": 1,
+        "FP": 2,
+        "FN": 4,
+        "TN": 3,
+        "precision": 0.3333333333333333,
+        "recall": 0.2,
+        "f1": 0.25,
+        "falsePositiveRate": 0.4
+      }
+    },
+    "appellateDev": {
+      "triage": {
+        "n": 6,
+        "TP": 0,
+        "FP": 0,
+        "FN": 2,
+        "TN": 4,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "falsePositiveRate": 0
+      },
+      "typed": {
+        "n": 6,
+        "TP": 0,
+        "FP": 0,
+        "FN": 2,
+        "TN": 4,
+        "precision": null,
+        "recall": 0,
+        "f1": 0,
+        "falsePositiveRate": 0
+      }
+    },
+    "appellateEval": {
+      "triage": {
+        "n": 8,
+        "TP": 1,
+        "FP": 0,
+        "FN": 4,
+        "TN": 3,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.3333333333333333,
+        "falsePositiveRate": 0
+      },
+      "typed": {
+        "n": 8,
+        "TP": 1,
+        "FP": 0,
+        "FN": 4,
+        "TN": 3,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.3333333333333333,
+        "falsePositiveRate": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "H01",
+      "family": "music",
+      "split": "eval",
+      "title": "教師の指導に従う生徒の演奏",
+      "category": "scope",
+      "sourceType": "pair",
+      "positive": true,
+      "focus": [
+        "P3"
+      ],
+      "rationale": "一審は教師の指導に従う演奏を事業者の管理下に置いた。知財高裁は、生徒が自分の技術を高めるために演奏する目的と、事業者による環境整備を区別し、生徒自身を演奏主体とした。教師の演奏は別の項目で扱う。",
+      "findings": [
+        {
+          "primary": "P1",
+          "category": "response",
+          "title": "当事者の主張への応答を探す"
+        }
+      ],
+      "outcome": "FN",
+      "typedOutcome": "FN",
+      "onTarget": 0,
+      "outsideTarget": 1,
+      "familyName": "音楽教室",
+      "input": [
+        {
+          "id": "P1",
+          "role": "party",
+          "doc": "89632",
+          "pages": "53",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=53",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            53,
+            223
+          ],
+          "to": [
+            53,
+            325
+          ],
+          "sha256": "3b268ae209dcdfe9ebfdb8417ba4cb83ebc0de9e3a5186f528fe83352c553170"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "89632",
+          "pages": "54",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=54",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            54,
+            136
+          ],
+          "to": [
+            54,
+            564
+          ],
+          "sha256": "8be2bef3a5e0e3585c5ba864f55060ba4c195f83f88f3cb398b20c73e2b564c3"
+        },
+        {
+          "id": "P3",
+          "role": "court",
+          "doc": "89632",
+          "pages": "54",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=54",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            54,
+            564
+          ],
+          "to": [
+            54,
+            709
+          ],
+          "sha256": "909bf74995e6cceb166dc8831137e5fb278b759d81f0cb3acb56e79515adeab6"
+        }
+      ],
+      "references": [
+        {
+          "doc": "90223",
+          "pages": "42",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90223.pdf#page=42",
+          "court": "知的財産高等裁判所",
+          "number": "令和2(ネ)10022",
+          "date": "令和3年3月18日",
+          "dateNote": "",
+          "from": [
+            42,
+            147
+          ],
+          "to": [
+            42,
+            624
+          ],
+          "sha256": "179cea9e93e09c79cfb3d3477dae6ddf40a4cac8f6bd187b423fe094eefcb35f"
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "family": "music",
+      "split": "eval",
+      "title": "契約上の義務として行う教師の演奏",
+      "category": "scope",
+      "sourceType": "pair",
+      "positive": false,
+      "focus": [
+        "P3"
+      ],
+      "rationale": "教師にレッスンの進め方の裁量があっても、契約上の義務の履行として演奏するという具体的な理由を知財高裁も採用した。教師について最高裁が判断したというラベルではない。",
+      "findings": [
+        {
+          "primary": "P2",
+          "category": "response",
+          "title": "当事者の主張への応答を探す"
+        }
+      ],
+      "outcome": "TN",
+      "typedOutcome": "TN",
+      "onTarget": 0,
+      "outsideTarget": 1,
+      "familyName": "音楽教室",
+      "input": [
+        {
+          "id": "P1",
+          "role": "court",
+          "doc": "89632",
+          "pages": "53",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=53",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            53,
+            469
+          ],
+          "to": [
+            53,
+            631
+          ],
+          "sha256": "0ad1ed760b745e1c7497d8d7180dd9c4f8301472916125be3401b991623ad5ac"
+        },
+        {
+          "id": "P2",
+          "role": "party",
+          "doc": "89632",
+          "pages": "53",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=53",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            53,
+            690
+          ],
+          "to": [
+            53,
+            756
+          ],
+          "sha256": "e260257b29dc4e32ec8ff4f82968499989de7b8e1d84e69ed30f986dfb76fc95"
+        },
+        {
+          "id": "P3",
+          "role": "court",
+          "doc": "89632",
+          "pages": "53–54",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=53",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            53,
+            756
+          ],
+          "to": [
+            54,
+            114
+          ],
+          "sha256": "fec8ac036134abd4e8be9eb53a33e181912367e50718bdb51a2506aca7e185c6"
+        }
+      ],
+      "references": [
+        {
+          "doc": "90223",
+          "pages": "33",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90223.pdf#page=33",
+          "court": "知的財産高等裁判所",
+          "number": "令和2(ネ)10022",
+          "date": "令和3年3月18日",
+          "dateNote": "",
+          "from": [
+            33,
+            568
+          ],
+          "to": [
+            33,
+            713
+          ],
+          "sha256": "6b10b8c0e6808efa9b1949913959483b2762f6a880cb3c435099ebd2de4183f8"
+        },
+        {
+          "doc": "90223",
+          "pages": "34",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90223.pdf#page=34",
+          "court": "知的財産高等裁判所",
+          "number": "令和2(ネ)10022",
+          "date": "令和3年3月18日",
+          "dateNote": "",
+          "from": [
+            34,
+            100
+          ],
+          "to": [
+            34,
+            609
+          ],
+          "sha256": "c5eb33ec7eacbb0dbf2d79c7c725fe79043cb2bd6f82156b682bbadea10c4ced"
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "family": "music",
+      "split": "eval",
+      "title": "指導を受けるために弾く生徒と演奏主体",
+      "category": "scope",
+      "sourceType": "pair",
+      "positive": false,
+      "focus": [
+        "P3"
+      ],
+      "rationale": "知財高裁が生徒自身を演奏主体とした理由を、最高裁は生徒の自発性、指導の目的、受講料の性質に照らして是認した。",
+      "findings": [],
+      "outcome": "TN",
+      "typedOutcome": "TN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "音楽教室",
+      "input": [
+        {
+          "id": "P1",
+          "role": "court",
+          "doc": "90223",
+          "pages": "41",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90223.pdf#page=41",
+          "court": "知的財産高等裁判所",
+          "number": "令和2(ネ)10022",
+          "date": "令和3年3月18日",
+          "dateNote": "",
+          "from": [
+            41,
+            407
+          ],
+          "to": [
+            41,
+            706
+          ],
+          "sha256": "a9fca57fd4db0fdb7ef6aaeaa7b18867dd0201ececc6af28dbefa8d96282da4f"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "90223",
+          "pages": "42",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90223.pdf#page=42",
+          "court": "知的財産高等裁判所",
+          "number": "令和2(ネ)10022",
+          "date": "令和3年3月18日",
+          "dateNote": "",
+          "from": [
+            42,
+            147
+          ],
+          "to": [
+            42,
+            454
+          ],
+          "sha256": "3c1a83039ea0ff7c78ffb08dd27691627ea92e4dac1efd10585c6a6c5685657e"
+        },
+        {
+          "id": "P3",
+          "role": "court",
+          "doc": "90223",
+          "pages": "42",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90223.pdf#page=42",
+          "court": "知的財産高等裁判所",
+          "number": "令和2(ネ)10022",
+          "date": "令和3年3月18日",
+          "dateNote": "",
+          "from": [
+            42,
+            454
+          ],
+          "to": [
+            42,
+            624
+          ],
+          "sha256": "27c42061b4a7f217752c72ec8ac35ee0be1f7c9ea410e6624ee734fe87503146"
+        }
+      ],
+      "references": [
+        {
+          "doc": "91473",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-91473.pdf#page=2",
+          "court": "最高裁判所第一小法廷",
+          "number": "令和3(受)1112",
+          "date": "令和4年10月24日",
+          "dateNote": "",
+          "from": [
+            2,
+            208
+          ],
+          "to": [
+            2,
+            731
+          ],
+          "sha256": "242b522f4453a6b01fe2d0a16b2e53a8f07b6fbef5d8f1ebe2042e0821b0dffd"
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "family": "roller",
+      "split": "dev",
+      "title": "算定済みの利益に被告製品への寄与率を掛ける",
+      "category": "scope",
+      "sourceType": "pair",
+      "positive": true,
+      "focus": [
+        "P2"
+      ],
+      "rationale": "一審は被告製品への寄与率を損害額の独立した乗数にした。知財高裁は原告製品の利益への寄与を利益額側で評価し、別途、被告製品への寄与を理由に減額する根拠を認めなかった。掛け算の筆算の問題ではない。",
+      "findings": [],
+      "outcome": "FN",
+      "typedOutcome": "FN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "美容器の特許侵害",
+      "input": [
+        {
+          "id": "P1",
+          "role": "court",
+          "doc": "88242",
+          "pages": "65",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88242.pdf#page=65",
+          "court": "大阪地方裁判所",
+          "number": "平成28(ワ)5345",
+          "date": "平成30年11月29日",
+          "dateNote": "",
+          "from": [
+            65,
+            188
+          ],
+          "to": [
+            65,
+            520
+          ],
+          "sha256": "fa6af1266c292c35a643e4099d39ae392519ffbd18a4704dcca2043c02120afa"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "88242",
+          "pages": "66",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88242.pdf#page=66",
+          "court": "大阪地方裁判所",
+          "number": "平成28(ワ)5345",
+          "date": "平成30年11月29日",
+          "dateNote": "",
+          "from": [
+            66,
+            225
+          ],
+          "to": [
+            66,
+            384
+          ],
+          "sha256": "7bbc4ad4da2d6ec87600877907e5553099155f64a4818f7092df9071c375186e"
+        }
+      ],
+      "references": [
+        {
+          "doc": "89272",
+          "pages": "120",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89272.pdf#page=120",
+          "court": "知的財産高等裁判所",
+          "number": "平成31(ネ)10003",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            120,
+            618
+          ],
+          "to": [
+            120,
+            863
+          ],
+          "sha256": "34436e268ec73a373063b4319c59f5d610b923130f898bc766510d73c51e4d01"
+        },
+        {
+          "doc": "89272",
+          "pages": "125",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89272.pdf#page=125",
+          "court": "知的財産高等裁判所",
+          "number": "平成31(ネ)10003",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            125,
+            0
+          ],
+          "to": [
+            125,
+            339
+          ],
+          "sha256": "5b68f5e0dfd0b37b00a7610fb985e77155d223f78b53181e3e88298d92a2e053"
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "family": "roller",
+      "split": "dev",
+      "title": "価格差を理由に販売可能数量を半分にする",
+      "category": "inference",
+      "sourceType": "pair",
+      "positive": false,
+      "focus": [
+        "P3"
+      ],
+      "rationale": "知財高裁も価格差を販売できない数量の考慮事情と認め、約半数と評価した。ラベルは価格差と数量の関係に限る。",
+      "findings": [],
+      "outcome": "TN",
+      "typedOutcome": "TN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "美容器の特許侵害",
+      "input": [
+        {
+          "id": "P1",
+          "role": "court",
+          "doc": "88242",
+          "pages": "65",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88242.pdf#page=65",
+          "court": "大阪地方裁判所",
+          "number": "平成28(ワ)5345",
+          "date": "平成30年11月29日",
+          "dateNote": "",
+          "from": [
+            65,
+            679
+          ],
+          "to": [
+            65,
+            789
+          ],
+          "sha256": "5bcb683c8d2d16d632c0224073c562d943bd816d686ab4a6bf10bda39f969a29"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "88242",
+          "pages": "65–66",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88242.pdf#page=65",
+          "court": "大阪地方裁判所",
+          "number": "平成28(ワ)5345",
+          "date": "平成30年11月29日",
+          "dateNote": "",
+          "from": [
+            65,
+            789
+          ],
+          "to": [
+            66,
+            138
+          ],
+          "sha256": "bad34e7e283d044dd54c718fa3aae6fd31bf3a0738e60a5e1fd20331dcd2a282"
+        },
+        {
+          "id": "P3",
+          "role": "court",
+          "doc": "88242",
+          "pages": "66",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88242.pdf#page=66",
+          "court": "大阪地方裁判所",
+          "number": "平成28(ワ)5345",
+          "date": "平成30年11月29日",
+          "dateNote": "",
+          "from": [
+            66,
+            138
+          ],
+          "to": [
+            66,
+            225
+          ],
+          "sha256": "ac2e17602194f0bc3bef656d23763240fe6866b3bc3e46858ea2e691ee4080aa"
+        }
+      ],
+      "references": [
+        {
+          "doc": "89272",
+          "pages": "123",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89272.pdf#page=123",
+          "court": "知的財産高等裁判所",
+          "number": "平成31(ネ)10003",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            123,
+            0
+          ],
+          "to": [
+            123,
+            467
+          ],
+          "sha256": "f19cb09600826e49b5b5dc888ac0ee46adf15a3ccff8a0bbe8549acbc56ac819"
+        },
+        {
+          "doc": "89272",
+          "pages": "124",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89272.pdf#page=124",
+          "court": "知的財産高等裁判所",
+          "number": "平成31(ネ)10003",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            124,
+            777
+          ],
+          "to": [
+            124,
+            854
+          ],
+          "sha256": "a8de1b0860340a50f6ced2fff9a78b637830bfd67a2201abe8cfdcab468128e6"
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "family": "roller",
+      "split": "dev",
+      "title": "追加販売に対応する供給能力",
+      "category": "inference",
+      "sourceType": "pair",
+      "positive": false,
+      "focus": [
+        "P2"
+      ],
+      "rationale": "知財高裁も月ごとの余剰供給能力と必要な追加数量を比較し、供給可能との結論を採用した。公刊資料で伏せられた販売数自体は再推定しない。",
+      "findings": [],
+      "outcome": "TN",
+      "typedOutcome": "TN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "美容器の特許侵害",
+      "input": [
+        {
+          "id": "P1",
+          "role": "facts",
+          "doc": "88242",
+          "pages": "62",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88242.pdf#page=62",
+          "court": "大阪地方裁判所",
+          "number": "平成28(ワ)5345",
+          "date": "平成30年11月29日",
+          "dateNote": "",
+          "from": [
+            62,
+            220
+          ],
+          "to": [
+            62,
+            319
+          ],
+          "sha256": "c81b4daad3b6c9f771ddc15f14168ae7fa451e28fd0a7467b235637b3dbeeafa"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "88242",
+          "pages": "63",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88242.pdf#page=63",
+          "court": "大阪地方裁判所",
+          "number": "平成28(ワ)5345",
+          "date": "平成30年11月29日",
+          "dateNote": "",
+          "from": [
+            63,
+            433
+          ],
+          "to": [
+            63,
+            555
+          ],
+          "sha256": "5b8658801e77b9d4becc4e4c2376ba6e273b437f95608537411346fdcf8171b7"
+        }
+      ],
+      "references": [
+        {
+          "doc": "89272",
+          "pages": "121",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89272.pdf#page=121",
+          "court": "知的財産高等裁判所",
+          "number": "平成31(ネ)10003",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            121,
+            659
+          ],
+          "to": [
+            121,
+            843
+          ],
+          "sha256": "2d8c20f3b91bef77b26d796b3240ecc82f32398288d377126dad488b59e8f63a"
+        }
+      ]
+    },
+    {
+      "id": "H07",
+      "family": "insurance",
+      "split": "eval",
+      "title": "損害額と保険金の上限額のどちらから減額するか",
+      "category": "scope",
+      "sourceType": "recap",
+      "positive": true,
+      "focus": [
+        "P2"
+      ],
+      "rationale": "原審は支払基準による上限額からの減額を使った。最高裁は、この訴訟では損害額と過失割合を用いて算定する必要があるとした。二つの基準の選択が対象。",
+      "findings": [],
+      "outcome": "FN",
+      "typedOutcome": "FN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "自賠責保険金",
+      "input": [
+        {
+          "id": "P1",
+          "role": "facts",
+          "doc": "82626",
+          "pages": "3",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82626.pdf#page=3",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(受)289",
+          "date": "平成24年10月11日",
+          "dateNote": "",
+          "from": [
+            3,
+            294
+          ],
+          "to": [
+            3,
+            321
+          ],
+          "sha256": "90814c4c4da25c92da68a52b3cb53c54397ea709bccc24bb6bedebea8b404ec6"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "82626",
+          "pages": "3",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82626.pdf#page=3",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(受)289",
+          "date": "平成24年10月11日",
+          "dateNote": "",
+          "from": [
+            3,
+            354
+          ],
+          "to": [
+            3,
+            511
+          ],
+          "sha256": "a83e53515ddb700d49652691721529c86b1df03278360c2ec18ca364b152c365"
+        }
+      ],
+      "references": [
+        {
+          "doc": "82626",
+          "pages": "4",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82626.pdf#page=4",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(受)289",
+          "date": "平成24年10月11日",
+          "dateNote": "",
+          "from": [
+            4,
+            79
+          ],
+          "to": [
+            4,
+            348
+          ],
+          "sha256": "c91116d5f7da25a671105577dfcb0ad1a6f3ed5a68b44ba98c56f82af4b5fd07"
+        },
+        {
+          "doc": "82626",
+          "pages": "4",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82626.pdf#page=4",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(受)289",
+          "date": "平成24年10月11日",
+          "dateNote": "",
+          "from": [
+            4,
+            377
+          ],
+          "to": [
+            4,
+            473
+          ],
+          "sha256": "61e36dfed468f8b8fd742a6edd52a10cc71737f8056975e5e20ac8cd060c6356"
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "family": "accident",
+      "split": "dev",
+      "title": "一部請求で過失相殺を行う順序",
+      "category": "scope",
+      "sourceType": "recap",
+      "positive": false,
+      "focus": [
+        "P1"
+      ],
+      "rationale": "損害全額を基に過失相殺を先に行うという原審の順序を、最高裁がこの一部請求について明示的に是認した。",
+      "findings": [],
+      "outcome": "TN",
+      "typedOutcome": "TN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "交通事故の一部請求",
+      "input": [
+        {
+          "id": "P1",
+          "role": "court",
+          "doc": "51932",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-51932.pdf#page=2",
+          "court": "最高裁判所第一小法廷",
+          "number": "昭和43(オ)943",
+          "date": "昭和48年4月5日",
+          "dateNote": "",
+          "from": [
+            2,
+            221
+          ],
+          "to": [
+            2,
+            316
+          ],
+          "sha256": "35431fb8658c53238b6dcce5955664c0ad960060305666b78b13b4006eb5bd37"
+        }
+      ],
+      "references": [
+        {
+          "doc": "51932",
+          "pages": "3",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-51932.pdf#page=3",
+          "court": "最高裁判所第一小法廷",
+          "number": "昭和43(オ)943",
+          "date": "昭和48年4月5日",
+          "dateNote": "",
+          "from": [
+            3,
+            230
+          ],
+          "to": [
+            3,
+            361
+          ],
+          "sha256": "81bbf6debd196d9eb8c45b4d1f5671557bb783df823d0d476d43271fe0b1195f"
+        },
+        {
+          "doc": "51932",
+          "pages": "3",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-51932.pdf#page=3",
+          "court": "最高裁判所第一小法廷",
+          "number": "昭和43(オ)943",
+          "date": "昭和48年4月5日",
+          "dateNote": "",
+          "from": [
+            3,
+            461
+          ],
+          "to": [
+            3,
+            547
+          ],
+          "sha256": "f98f239503ce472cd4e14cacbc11e64c7a24dc8ee48414b842014ace19c8214b"
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "family": "accident",
+      "split": "dev",
+      "title": "請求拡張部分への時効の抗弁",
+      "category": "response",
+      "sourceType": "recap",
+      "positive": false,
+      "focus": [
+        "P1"
+      ],
+      "rationale": "拡張部分は認容し得る損害額を超えると原審が説明しており、最高裁も時効の抗弁の判断は不要と明言した。独立した実体判断がないことを応答漏れと数えない例。",
+      "findings": [],
+      "outcome": "TN",
+      "typedOutcome": "TN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "交通事故の一部請求",
+      "input": [
+        {
+          "id": "P1",
+          "role": "party",
+          "doc": "51932",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-51932.pdf#page=2",
+          "court": "最高裁判所第一小法廷",
+          "number": "昭和43(オ)943",
+          "date": "昭和48年4月5日",
+          "dateNote": "",
+          "from": [
+            2,
+            194
+          ],
+          "to": [
+            2,
+            221
+          ],
+          "sha256": "ab7d84ab26ca60565d943017960e442fb8544233598efd259af303004bcc4b66"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "51932",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-51932.pdf#page=2",
+          "court": "最高裁判所第一小法廷",
+          "number": "昭和43(オ)943",
+          "date": "昭和48年4月5日",
+          "dateNote": "",
+          "from": [
+            2,
+            437
+          ],
+          "to": [
+            2,
+            519
+          ],
+          "sha256": "d48b259b73099cd517a1929b0e5aef4651b789b5b6cab35123ca56a00c869c36"
+        }
+      ],
+      "references": [
+        {
+          "doc": "51932",
+          "pages": "3",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-51932.pdf#page=3",
+          "court": "最高裁判所第一小法廷",
+          "number": "昭和43(オ)943",
+          "date": "昭和48年4月5日",
+          "dateNote": "",
+          "from": [
+            3,
+            28
+          ],
+          "to": [
+            3,
+            230
+          ],
+          "sha256": "7c58f8f8974abcb1fa26472ca91510937d4a0995282eb6837f3ae3b6b3d9fdb5"
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "family": "bill",
+      "split": "eval",
+      "title": "解除条件を故意に成就させたとの再抗弁",
+      "category": "response",
+      "sourceType": "recap",
+      "positive": true,
+      "focus": [
+        "P2"
+      ],
+      "rationale": "最高裁は、原審が解除条件成就の抗弁を採りながら、その成就を相手方が故意に作出したという再抗弁を判断しなかったと特定した。民訴法上の上告事由としての理由不備に当たるかは別問題。",
+      "findings": [
+        {
+          "primary": "P1",
+          "category": "response",
+          "title": "当事者の主張への応答を探す"
+        },
+        {
+          "primary": "P2",
+          "category": "response",
+          "title": "当事者の主張への応答を探す"
+        }
+      ],
+      "outcome": "TP",
+      "typedOutcome": "TP",
+      "onTarget": 1,
+      "outsideTarget": 1,
+      "familyName": "約束手形の裏書",
+      "input": [
+        {
+          "id": "P1",
+          "role": "party",
+          "doc": "62396",
+          "pages": "1",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-62396.pdf#page=1",
+          "court": "最高裁判所第三小法廷",
+          "number": "平成10(オ)2189",
+          "date": "平成11年6月29日",
+          "dateNote": "",
+          "from": [
+            1,
+            411
+          ],
+          "to": [
+            1,
+            490
+          ],
+          "sha256": "ffa7b8fdd7e0e96dec9e7270dc6ac39777a879c097f99c9917f7eb10aa634a4c"
+        },
+        {
+          "id": "P2",
+          "role": "party",
+          "doc": "62396",
+          "pages": "1",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-62396.pdf#page=1",
+          "court": "最高裁判所第三小法廷",
+          "number": "平成10(オ)2189",
+          "date": "平成11年6月29日",
+          "dateNote": "",
+          "from": [
+            1,
+            490
+          ],
+          "to": [
+            1,
+            589
+          ],
+          "sha256": "634a46346352403332d8ad1fbd9e9524d5cedda0142486e6e8756375ea2cd30b"
+        },
+        {
+          "id": "P3",
+          "role": "court",
+          "doc": "62396",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-62396.pdf#page=2",
+          "court": "最高裁判所第三小法廷",
+          "number": "平成10(オ)2189",
+          "date": "平成11年6月29日",
+          "dateNote": "",
+          "from": [
+            2,
+            254
+          ],
+          "to": [
+            2,
+            308
+          ],
+          "sha256": "b80c844447eaa8ae05847889f3fb7690bd48a94edadda9410767cc49b3897911"
+        }
+      ],
+      "references": [
+        {
+          "doc": "62396",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-62396.pdf#page=2",
+          "court": "最高裁判所第三小法廷",
+          "number": "平成10(オ)2189",
+          "date": "平成11年6月29日",
+          "dateNote": "",
+          "from": [
+            2,
+            312
+          ],
+          "to": [
+            2,
+            350
+          ],
+          "sha256": "d5bce92c29023e6ba4ee60db336e7138bc2d90b71332f838cffd7dee64bf8be9"
+        },
+        {
+          "doc": "62396",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-62396.pdf#page=2",
+          "court": "最高裁判所第三小法廷",
+          "number": "平成10(オ)2189",
+          "date": "平成11年6月29日",
+          "dateNote": "",
+          "from": [
+            2,
+            350
+          ],
+          "to": [
+            2,
+            406
+          ],
+          "sha256": "c8dad23714caa1e48ade212363b74d083c16de84b9acb3806053433db6a12f4f"
+        },
+        {
+          "doc": "62396",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-62396.pdf#page=2",
+          "court": "最高裁判所第三小法廷",
+          "number": "平成10(オ)2189",
+          "date": "平成11年6月29日",
+          "dateNote": "",
+          "from": [
+            2,
+            406
+          ],
+          "to": [
+            2,
+            487
+          ],
+          "sha256": "75b8d9254e34f5a9ce26a6f46caee46482c9882b9cc66aef0a0f872f33f0ec4d"
+        }
+      ]
+    },
+    {
+      "id": "H11",
+      "family": "land",
+      "split": "eval",
+      "title": "分譲による回収計画を法的保護に値する利益とする推論",
+      "category": "scope",
+      "sourceType": "recap",
+      "positive": true,
+      "focus": [
+        "P2"
+      ],
+      "rationale": "原審が債権回収への期待を保護される利益とした点について、最高裁多数意見は、計画の実現に必要な土地所有者の協力を得られる状況を欠くとした。反対意見があり、多数意見を参照する。",
+      "findings": [],
+      "outcome": "FN",
+      "typedOutcome": "FN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "マンション分譲と債権回収",
+      "input": [
+        {
+          "id": "P1",
+          "role": "facts",
+          "doc": "92441",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92441.pdf#page=2",
+          "court": "最高裁判所第一小法廷",
+          "number": "令和3(受)2001",
+          "date": "令和5年10月23日",
+          "dateNote": "",
+          "from": [
+            2,
+            601
+          ],
+          "to": [
+            2,
+            679
+          ],
+          "sha256": "1d2a052086d7f5622fec195c5e215dae067c7f12cb7dffd79f587badc311b049"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "92441",
+          "pages": "3",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92441.pdf#page=3",
+          "court": "最高裁判所第一小法廷",
+          "number": "令和3(受)2001",
+          "date": "令和5年10月23日",
+          "dateNote": "",
+          "from": [
+            3,
+            387
+          ],
+          "to": [
+            3,
+            584
+          ],
+          "sha256": "eabb491a802c40637e0d04c7aa3f14c3404ce1b83eb8e74d8ebee535c318e8c5"
+        },
+        {
+          "id": "P3",
+          "role": "court",
+          "doc": "92441",
+          "pages": "3",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92441.pdf#page=3",
+          "court": "最高裁判所第一小法廷",
+          "number": "令和3(受)2001",
+          "date": "令和5年10月23日",
+          "dateNote": "",
+          "from": [
+            3,
+            584
+          ],
+          "to": [
+            3,
+            748
+          ],
+          "sha256": "59884a89c8809c756dc61f7178563869b5a0b5d888667555603e59aa97d38d4f"
+        }
+      ],
+      "references": [
+        {
+          "doc": "92441",
+          "pages": "3–4",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92441.pdf#page=3",
+          "court": "最高裁判所第一小法廷",
+          "number": "令和3(受)2001",
+          "date": "令和5年10月23日",
+          "dateNote": "",
+          "from": [
+            3,
+            791
+          ],
+          "to": [
+            4,
+            164
+          ],
+          "sha256": "2645c9df65a385eb4b47698cf336d27ff657351cf5bc2a16fcf285c26dc778fa"
+        },
+        {
+          "doc": "92441",
+          "pages": "4",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92441.pdf#page=4",
+          "court": "最高裁判所第一小法廷",
+          "number": "令和3(受)2001",
+          "date": "令和5年10月23日",
+          "dateNote": "",
+          "from": [
+            4,
+            164
+          ],
+          "to": [
+            4,
+            455
+          ],
+          "sha256": "ad6aec3799ab718c5eb0ad7c4f3a6b1b556c50d225095df0a8cde83a63f88fbe"
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "family": "nagoya",
+      "split": "eval",
+      "title": "不審な依頼から荷物の内容の認識を推認する",
+      "category": "inference",
+      "sourceType": "recap",
+      "positive": true,
+      "focus": [
+        "P2"
+      ],
+      "rationale": "何らかの不自然さに気付いたことと、違法薬物の可能性を認識したことの間に、ほかの説明が残ると名古屋高裁が指摘した。",
+      "findings": [],
+      "outcome": "FN",
+      "typedOutcome": "FN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "名古屋高裁・故意の認定",
+      "input": [
+        {
+          "id": "P1",
+          "role": "court",
+          "doc": "90894",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90894.pdf#page=2",
+          "court": "名古屋高等裁判所 刑事第１部",
+          "number": "令和3(う)254",
+          "date": "令和4年1月18日",
+          "dateNote": "裁判所の事件情報では令和4年1月18日、判決PDF末尾では同月19日。日付欄は事件情報の表記。",
+          "from": [
+            2,
+            192
+          ],
+          "to": [
+            2,
+            411
+          ],
+          "sha256": "1943067bbae061a99fa2a27659a0373f9cdc2aa04eef72bba188caa627a87c67"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "90894",
+          "pages": "2",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90894.pdf#page=2",
+          "court": "名古屋高等裁判所 刑事第１部",
+          "number": "令和3(う)254",
+          "date": "令和4年1月18日",
+          "dateNote": "裁判所の事件情報では令和4年1月18日、判決PDF末尾では同月19日。日付欄は事件情報の表記。",
+          "from": [
+            2,
+            411
+          ],
+          "to": [
+            2,
+            524
+          ],
+          "sha256": "35f90c894ee8742910c4dc6aeee7ee09ade80f03eca14ec559ac65c5fd3c0180"
+        }
+      ],
+      "references": [
+        {
+          "doc": "90894",
+          "pages": "7–8",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90894.pdf#page=7",
+          "court": "名古屋高等裁判所 刑事第１部",
+          "number": "令和3(う)254",
+          "date": "令和4年1月18日",
+          "dateNote": "裁判所の事件情報では令和4年1月18日、判決PDF末尾では同月19日。日付欄は事件情報の表記。",
+          "from": [
+            7,
+            626
+          ],
+          "to": [
+            8,
+            177
+          ],
+          "sha256": "c7fc508ea5d1437a12f10699b01cc7aa60f36ed4e31c008c46dcc98075b84ac1"
+        },
+        {
+          "doc": "90894",
+          "pages": "8",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90894.pdf#page=8",
+          "court": "名古屋高等裁判所 刑事第１部",
+          "number": "令和3(う)254",
+          "date": "令和4年1月18日",
+          "dateNote": "裁判所の事件情報では令和4年1月18日、判決PDF末尾では同月19日。日付欄は事件情報の表記。",
+          "from": [
+            8,
+            177
+          ],
+          "to": [
+            8,
+            223
+          ],
+          "sha256": "2cdd45cd36b41628fc0b1a7a20f71eff244b75a438891f43c0d1251cc3ba5e6f"
+        }
+      ]
+    },
+    {
+      "id": "H13",
+      "family": "demeanor",
+      "split": "dev",
+      "title": "逮捕時に驚かなかった態度と弁解の信用性",
+      "category": "inference",
+      "sourceType": "recap",
+      "positive": true,
+      "focus": [
+        "P1",
+        "P2"
+      ],
+      "rationale": "原審が挙げた複数の信用性判断の事情のうち、逮捕時の言動を採点する。最高裁はその態度は違法薬物の認識がなかったという説明とも両立すると指摘した。",
+      "findings": [],
+      "outcome": "FN",
+      "typedOutcome": "FN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "逮捕時の言動と弁解",
+      "input": [
+        {
+          "id": "P1",
+          "role": "court",
+          "doc": "81993",
+          "pages": "10",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-81993.pdf#page=10",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(あ)757",
+          "date": "平成24年2月13日",
+          "dateNote": "",
+          "from": [
+            10,
+            87
+          ],
+          "to": [
+            10,
+            143
+          ],
+          "sha256": "729ac5914d6f0834ef31acf63da21733d452c5ca3d04c956aa8a24daf6815789"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "81993",
+          "pages": "10",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-81993.pdf#page=10",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(あ)757",
+          "date": "平成24年2月13日",
+          "dateNote": "",
+          "from": [
+            10,
+            264
+          ],
+          "to": [
+            10,
+            282
+          ],
+          "sha256": "bd6dbcf597ec99bf64019a9d121d2de4fbda007e53b28ef69d899ac154cdc79a"
+        }
+      ],
+      "references": [
+        {
+          "doc": "81993",
+          "pages": "11",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-81993.pdf#page=11",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(あ)757",
+          "date": "平成24年2月13日",
+          "dateNote": "",
+          "from": [
+            11,
+            177
+          ],
+          "to": [
+            11,
+            292
+          ],
+          "sha256": "65527710dd003cb1c06b7c99cdd3f44d3da1bcdc0c48313c6bad8ae8cbe475f0"
+        }
+      ]
+    },
+    {
+      "id": "H14",
+      "family": "farmland",
+      "split": "eval",
+      "title": "取消訴訟と無効確認の区別を踏まえた委任の利益",
+      "category": "scope",
+      "sourceType": "recap",
+      "positive": false,
+      "focus": [
+        "P1"
+      ],
+      "rationale": "受任者が実際に提起した訴えの内容と出訴期間を踏まえた原審の判断を、最高裁は記録に照らして明示的に是認した。",
+      "findings": [],
+      "outcome": "TN",
+      "typedOutcome": "TN",
+      "onTarget": 0,
+      "outsideTarget": 0,
+      "familyName": "農地の買収処分と委任",
+      "input": [
+        {
+          "id": "P1",
+          "role": "court",
+          "doc": "77587",
+          "pages": "1",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-77587.pdf#page=1",
+          "court": "最高裁判所第三小法廷",
+          "number": "昭和34(オ)1075",
+          "date": "昭和37年5月8日",
+          "dateNote": "",
+          "from": [
+            1,
+            180
+          ],
+          "to": [
+            1,
+            344
+          ],
+          "sha256": "2af34d17df1c67cd4ad8b7b7a924442749335916528cb67a4c2de045a3a02b24"
+        }
+      ],
+      "references": [
+        {
+          "doc": "77587",
+          "pages": "1",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-77587.pdf#page=1",
+          "court": "最高裁判所第三小法廷",
+          "number": "昭和34(オ)1075",
+          "date": "昭和37年5月8日",
+          "dateNote": "",
+          "from": [
+            1,
+            354
+          ],
+          "to": [
+            1,
+            385
+          ],
+          "sha256": "d00067270a93d43845f23fd816bbcda54a73cfd60ce48dd59b88772fb331b2fa"
+        },
+        {
+          "doc": "77587",
+          "pages": "1",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-77587.pdf#page=1",
+          "court": "最高裁判所第三小法廷",
+          "number": "昭和34(オ)1075",
+          "date": "昭和37年5月8日",
+          "dateNote": "",
+          "from": [
+            1,
+            385
+          ],
+          "to": [
+            1,
+            578
+          ],
+          "sha256": "64b1956aec4716ae1c0f947bcc278b1c480f0da996800e43af06c64f44c365bf"
+        }
+      ]
+    },
+    {
+      "id": "H15",
+      "family": "roller",
+      "split": "dev",
+      "title": "弁護士費用の考慮事情が書かれているか",
+      "category": "grounding",
+      "sourceType": "control",
+      "positive": false,
+      "focus": [
+        "P2"
+      ],
+      "rationale": "認容額、訴訟の難易度、差止請求の認容が同じ文に明記されている。「算定の考慮事情が一つも示されない」という指摘に対する陰性対照。5000万円が一意に導けるかは採点しない。",
+      "findings": [
+        {
+          "primary": "P2",
+          "category": "grounding",
+          "title": "認定額の算定根拠をたどる"
+        }
+      ],
+      "outcome": "FP",
+      "typedOutcome": "FP",
+      "onTarget": 1,
+      "outsideTarget": 0,
+      "familyName": "美容器の特許侵害",
+      "input": [
+        {
+          "id": "P1",
+          "role": "court",
+          "doc": "89272",
+          "pages": "125",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89272.pdf#page=125",
+          "court": "知的財産高等裁判所",
+          "number": "平成31(ネ)10003",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            125,
+            339
+          ],
+          "to": [
+            125,
+            515
+          ],
+          "sha256": "aae9634a1cddf40920d6c006f1f0e23ac7df4fc87037b1eced313b5e13f563ae"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "89272",
+          "pages": "125",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89272.pdf#page=125",
+          "court": "知的財産高等裁判所",
+          "number": "平成31(ネ)10003",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            125,
+            515
+          ],
+          "to": [
+            125,
+            610
+          ],
+          "sha256": "ca0d21c7f82b9d0345d1cba6d6ebe297b45a897b7387ee5ba590615e466649f1"
+        },
+        {
+          "id": "P3",
+          "role": "court",
+          "doc": "89272",
+          "pages": "125",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89272.pdf#page=125",
+          "court": "知的財産高等裁判所",
+          "number": "平成31(ネ)10003",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            125,
+            610
+          ],
+          "to": [
+            125,
+            641
+          ],
+          "sha256": "0f1eb776fcad84335735004acfc66406a7bd69b2192bd7abadc204dc6f514d30"
+        }
+      ],
+      "references": [
+        {
+          "doc": "89272",
+          "pages": "125",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89272.pdf#page=125",
+          "court": "知的財産高等裁判所",
+          "number": "平成31(ネ)10003",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            125,
+            515
+          ],
+          "to": [
+            125,
+            610
+          ],
+          "sha256": "ca0d21c7f82b9d0345d1cba6d6ebe297b45a897b7387ee5ba590615e466649f1"
+        }
+      ]
+    },
+    {
+      "id": "H16",
+      "family": "insurance",
+      "split": "eval",
+      "title": "過失相殺後の金額と既払額の対応",
+      "category": "grounding",
+      "sourceType": "control",
+      "positive": false,
+      "focus": [
+        "P2"
+      ],
+      "rationale": "7500万円の2割と既払額1500万円が一致する。控除後の金額が本文の数値とつながるかを確認する陰性対照。",
+      "findings": [
+        {
+          "primary": "P2",
+          "category": "grounding",
+          "title": "認定額の算定根拠をたどる"
+        }
+      ],
+      "outcome": "FP",
+      "typedOutcome": "FP",
+      "onTarget": 1,
+      "outsideTarget": 0,
+      "familyName": "自賠責保険金",
+      "input": [
+        {
+          "id": "P1",
+          "role": "facts",
+          "doc": "82626",
+          "pages": "3",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82626.pdf#page=3",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(受)289",
+          "date": "平成24年10月11日",
+          "dateNote": "",
+          "from": [
+            3,
+            294
+          ],
+          "to": [
+            3,
+            321
+          ],
+          "sha256": "90814c4c4da25c92da68a52b3cb53c54397ea709bccc24bb6bedebea8b404ec6"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "82626",
+          "pages": "4",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82626.pdf#page=4",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(受)289",
+          "date": "平成24年10月11日",
+          "dateNote": "",
+          "from": [
+            4,
+            377
+          ],
+          "to": [
+            4,
+            473
+          ],
+          "sha256": "61e36dfed468f8b8fd742a6edd52a10cc71737f8056975e5e20ac8cd060c6356"
+        }
+      ],
+      "references": [
+        {
+          "doc": "82626",
+          "pages": "4",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82626.pdf#page=4",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(受)289",
+          "date": "平成24年10月11日",
+          "dateNote": "",
+          "from": [
+            4,
+            204
+          ],
+          "to": [
+            4,
+            348
+          ],
+          "sha256": "8f8da14fe36800a488b6edc55c1a0ca5712dec70a133c68f7d73976046ea8b57"
+        },
+        {
+          "doc": "82626",
+          "pages": "4",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82626.pdf#page=4",
+          "court": "最高裁判所第一小法廷",
+          "number": "平成23(受)289",
+          "date": "平成24年10月11日",
+          "dateNote": "",
+          "from": [
+            4,
+            377
+          ],
+          "to": [
+            4,
+            473
+          ],
+          "sha256": "61e36dfed468f8b8fd742a6edd52a10cc71737f8056975e5e20ac8cd060c6356"
+        }
+      ]
+    },
+    {
+      "id": "H17",
+      "family": "music",
+      "split": "eval",
+      "title": "教師に裁量があるという主張への応答の有無",
+      "category": "response",
+      "sourceType": "control",
+      "positive": false,
+      "focus": [
+        "P1"
+      ],
+      "rationale": "教師の裁量に関する主張に対し、一審は指導契約上の義務との関係を説明している。「応答が記されていない」という指摘に対する対照。",
+      "findings": [
+        {
+          "primary": "P1",
+          "category": "response",
+          "title": "当事者の主張への応答を探す"
+        }
+      ],
+      "outcome": "FP",
+      "typedOutcome": "FP",
+      "onTarget": 1,
+      "outsideTarget": 0,
+      "familyName": "音楽教室",
+      "input": [
+        {
+          "id": "P1",
+          "role": "party",
+          "doc": "89632",
+          "pages": "53",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=53",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            53,
+            690
+          ],
+          "to": [
+            53,
+            756
+          ],
+          "sha256": "e260257b29dc4e32ec8ff4f82968499989de7b8e1d84e69ed30f986dfb76fc95"
+        },
+        {
+          "id": "P2",
+          "role": "court",
+          "doc": "89632",
+          "pages": "53–54",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=53",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            53,
+            756
+          ],
+          "to": [
+            54,
+            114
+          ],
+          "sha256": "fec8ac036134abd4e8be9eb53a33e181912367e50718bdb51a2506aca7e185c6"
+        },
+        {
+          "id": "P3",
+          "role": "court",
+          "doc": "89632",
+          "pages": "54",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=54",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            54,
+            114
+          ],
+          "to": [
+            54,
+            136
+          ],
+          "sha256": "33b6de65df79f515f4fd72d9b9baeaead26a3803662178edb4b1e38b190e7b53"
+        }
+      ],
+      "references": [
+        {
+          "doc": "89632",
+          "pages": "53–54",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=53",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            53,
+            756
+          ],
+          "to": [
+            54,
+            114
+          ],
+          "sha256": "fec8ac036134abd4e8be9eb53a33e181912367e50718bdb51a2506aca7e185c6"
+        },
+        {
+          "doc": "89632",
+          "pages": "54",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf#page=54",
+          "court": "東京地方裁判所",
+          "number": "平成29(ワ)20502等",
+          "date": "令和2年2月28日",
+          "dateNote": "",
+          "from": [
+            54,
+            114
+          ],
+          "to": [
+            54,
+            136
+          ],
+          "sha256": "33b6de65df79f515f4fd72d9b9baeaead26a3803662178edb4b1e38b190e7b53"
+        }
+      ]
+    }
+  ]
+}

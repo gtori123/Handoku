@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174f4c">
+  <meta name="description" content="日本語の判決文を、原文と形式検証の双方から事後監査するワークスペース。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; worker-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="./brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <title>判読 — 判決文の論証監査</title>
+</head>
+<body>
+  <a class="skip" href="#workspace">監査画面へ</a>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="./" aria-label="判読 ホーム"><img src="./brand.svg" alt="" width="36" height="36"><span>判読</span><small>Handoku</small></a>
+      <div class="nav"><button class="navlink current" data-act="workspace">ワークスペース</button><button class="navlink" data-act="help">検証方法</button><a class="navlink" href="./benchmark.html" target="_blank" rel="noopener" aria-label="評価セット（新しいタブ）">評価セット</a></div>
+      <span class="local"><span data-icon="shield"></span>端末内で解析</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="hero"><div><h1>判決文の論証監査</h1><p>前提と結論のつながりを、判決の原文に戻って検証します。</p></div>
+      <div class="hero-actions"><button class="btn light" data-act="export"><span data-icon="download"></span>書き出す</button><button class="btn primary" data-act="open"><span data-icon="folder"></span>判決文を開く</button></div>
+    </div>
+    <section id="summary" aria-label="監査対象と進捗"></section>
+    <div id="workspace" tabindex="-1">
+      <div id="worknav" aria-label="表示する監査内容"></div>
+      <div class="panels"><section class="panel findings" id="findings" aria-label="監査結果"></section><section class="panel source" id="source" aria-label="判決原文"></section></div>
+    </div>
+    <footer><span><b>判読</b><span class="footer-dot">/</span>v1.0.0</span><a id="source-release" href="./downloads/handoku-source.zip" hidden download>ソースコード（ZIP）</a></footer>
+  </main>
+  <dialog id="modal" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>監査ツールを使用するにはJavaScriptを有効にしてください。</noscript>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

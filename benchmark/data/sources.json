@@ -1,0 +1,111 @@
+{
+  "51932": {
+    "court": "最高裁判所第一小法廷",
+    "number": "昭和43(オ)943",
+    "title": "損害賠償請求",
+    "date": "昭和48年4月5日",
+    "details": "https://www.courts.go.jp/hanrei/51932/detail2/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-51932.pdf",
+    "sha256": "f645ea6eb9c0e9cc06f2f80735ca64ff76b381f1354fe0390c48f47e3f55ddc5"
+  },
+  "62396": {
+    "court": "最高裁判所第三小法廷",
+    "number": "平成10(オ)2189",
+    "title": "約束手形金請求事件",
+    "date": "平成11年6月29日",
+    "details": "https://www.courts.go.jp/hanrei/62396/detail2/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-62396.pdf",
+    "sha256": "60f762e891b3dd2e2337d2f8b4d44d3505d183e75b09b3db94b523deee9e40ca"
+  },
+  "77587": {
+    "court": "最高裁判所第三小法廷",
+    "number": "昭和34(オ)1075",
+    "title": "報酬金請求",
+    "date": "昭和37年5月8日",
+    "details": "https://www.courts.go.jp/hanrei/77587/detail2/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-77587.pdf",
+    "sha256": "82a0433ca7d79464ea61e2b132ba60243a4144bd750b2d49c2e7dca52dcf5e40"
+  },
+  "81993": {
+    "court": "最高裁判所第一小法廷",
+    "number": "平成23(あ)757",
+    "title": "覚せい剤取締法違反，関税法違反被告事件",
+    "date": "平成24年2月13日",
+    "details": "https://www.courts.go.jp/hanrei/81993/detail2/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-81993.pdf",
+    "sha256": "2b23f8709708fe6f5dc53ab073595f519a25639215c5939f257dc8578c3da038"
+  },
+  "82626": {
+    "court": "最高裁判所第一小法廷",
+    "number": "平成23(受)289",
+    "title": "自賠責保険金請求事件",
+    "date": "平成24年10月11日",
+    "details": "https://www.courts.go.jp/hanrei/82626/detail2/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82626.pdf",
+    "sha256": "33eab41ac80edc559f29ad892bfa09675bf898df05f4502ddbba8374cc6e023c"
+  },
+  "88242": {
+    "court": "大阪地方裁判所",
+    "number": "平成28(ワ)5345",
+    "title": "特許権侵害差止等請求事件",
+    "date": "平成30年11月29日",
+    "details": "https://www.courts.go.jp/hanrei/88242/detail7/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-88242.pdf",
+    "sha256": "bb54c1b70ae8cb0b1acfa39923cb6778cac246e94fe359d7d0cba399956cb350"
+  },
+  "89272": {
+    "court": "知的財産高等裁判所",
+    "number": "平成31(ネ)10003",
+    "title": "特許権侵害差止等請求控訴事件",
+    "date": "令和2年2月28日",
+    "details": "https://www.courts.go.jp/hanrei/89272/detail7/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89272.pdf",
+    "sha256": "796d266f1706ce66497134a04cdcaede8de4963218b828dc75d043aae0807917"
+  },
+  "89632": {
+    "court": "東京地方裁判所",
+    "number": "平成29(ワ)20502等",
+    "title": "音楽教室における著作物使用にかかわる請求権不存在確認事件",
+    "date": "令和2年2月28日",
+    "details": "https://www.courts.go.jp/hanrei/89632/detail7/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89632.pdf",
+    "sha256": "c2d9adfac0a7e4dfa947701af290af989774e0856372775c9f635b8aa2c326ae"
+  },
+  "90223": {
+    "court": "知的財産高等裁判所",
+    "number": "令和2(ネ)10022",
+    "title": "音楽教室における著作物使用にかかわる請求権不存在確認請求控訴事件",
+    "date": "令和3年3月18日",
+    "details": "https://www.courts.go.jp/hanrei/90223/detail7/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90223.pdf",
+    "sha256": "d4416892b5a1b55abeb70a0bd7464241e6ff43ac7962da4e37a9c250cc89b783"
+  },
+  "90894": {
+    "court": "名古屋高等裁判所 刑事第１部",
+    "number": "令和3(う)254",
+    "title": "覚醒剤取締法違反、関税法違反被告事件",
+    "date": "令和4年1月18日",
+    "details": "https://www.courts.go.jp/hanrei/90894/detail4/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90894.pdf",
+    "sha256": "60a63ec7219840f6721a2b5fb2dfce486b0d17512cf6457ebc433c31055fa0f1",
+    "dateNote": "裁判所の事件情報では令和4年1月18日、判決PDF末尾では同月19日。日付欄は事件情報の表記。"
+  },
+  "91473": {
+    "court": "最高裁判所第一小法廷",
+    "number": "令和3(受)1112",
+    "title": "音楽教室における著作物使用に関わる請求権不存在確認請求事件",
+    "date": "令和4年10月24日",
+    "details": "https://www.courts.go.jp/hanrei/91473/detail2/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-91473.pdf",
+    "sha256": "c0dbb290d62d302e37eaae2baede11ae276e5409a41856c3e743f393c8d571b1"
+  },
+  "92441": {
+    "court": "最高裁判所第一小法廷",
+    "number": "令和3(受)2001",
+    "title": "損害賠償請求事件",
+    "date": "令和5年10月23日",
+    "details": "https://www.courts.go.jp/hanrei/92441/detail2/index.html",
+    "pdf": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92441.pdf",
+    "sha256": "956b5e0a896d374110d319793b99938716e4d75f1304f8b578172006cb061d0d"
+  }
+}

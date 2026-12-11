@@ -1,0 +1,17 @@
+{
+  "engine": "Handoku deterministic rules",
+  "engineVersion": "1.0.0",
+  "dataVersion": "1.0.0",
+  "engineFiles": {
+    "dist/audit.mjs": "e672cbc12d463546814804a4783ffaeb412644a3e54278a502ec0d2ed4c4d72a",
+    "dist/logic.mjs": "138c059790cc6d006e1d97d6bf0658449f826f4d398a80d027efce6c72f0bfeb",
+    "benchmark/run.mjs": "7079801d8866ed2c3d62602d7f6e40c91f42fe723abe3ba5432e9bc54c5d77cc",
+    "benchmark/score.mjs": "f852791ab81f12846b35f098890cecdef735736a255c8b142a41012b966a99c8"
+  },
+  "dataFiles": {
+    "benchmark/data/passages.json": "d0b319a4c7903b9fabe4dc8d119aadc9cfcd68066ee905e53cd462db80b8b296",
+    "benchmark/data/reference.json": "2bbb4261f986778c7e83068cc31f6d746af1e373a5f2d636b86a8d20a6ae4bc2",
+    "benchmark/data/sources.json": "3de4a23bc0e18629c66fa7591e64f629e8ce598445e7a1187325abe8f3e638cc"
+  },
+  "predictionSha256": "bef9d74eb1235b8192abde5b424a5339c771053881c490bf3223b9dbca0ba5b2"
+}

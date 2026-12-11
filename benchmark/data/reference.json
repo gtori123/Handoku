@@ -1,0 +1,620 @@
+{
+  "version": "1.0.0",
+  "families": {
+    "music": "音楽教室",
+    "roller": "美容器の特許侵害",
+    "insurance": "自賠責保険金",
+    "accident": "交通事故の一部請求",
+    "bill": "約束手形の裏書",
+    "land": "マンション分譲と債権回収",
+    "nagoya": "名古屋高裁・故意の認定",
+    "demeanor": "逮捕時の言動と弁解",
+    "farmland": "農地の買収処分と委任"
+  },
+  "items": [
+    {
+      "id": "H01",
+      "family": "music",
+      "split": "eval",
+      "title": "教師の指導に従う生徒の演奏",
+      "category": "scope",
+      "sourceType": "pair",
+      "positive": true,
+      "focus": [
+        "P3"
+      ],
+      "reference": [
+        {
+          "doc": "90223",
+          "from": [
+            42,
+            147
+          ],
+          "to": [
+            42,
+            624
+          ],
+          "sha256": "179cea9e93e09c79cfb3d3477dae6ddf40a4cac8f6bd187b423fe094eefcb35f"
+        }
+      ],
+      "rationale": "一審は教師の指導に従う演奏を事業者の管理下に置いた。知財高裁は、生徒が自分の技術を高めるために演奏する目的と、事業者による環境整備を区別し、生徒自身を演奏主体とした。教師の演奏は別の項目で扱う。"
+    },
+    {
+      "id": "H02",
+      "family": "music",
+      "split": "eval",
+      "title": "契約上の義務として行う教師の演奏",
+      "category": "scope",
+      "sourceType": "pair",
+      "positive": false,
+      "focus": [
+        "P3"
+      ],
+      "reference": [
+        {
+          "doc": "90223",
+          "from": [
+            33,
+            568
+          ],
+          "to": [
+            33,
+            713
+          ],
+          "sha256": "6b10b8c0e6808efa9b1949913959483b2762f6a880cb3c435099ebd2de4183f8"
+        },
+        {
+          "doc": "90223",
+          "from": [
+            34,
+            100
+          ],
+          "to": [
+            34,
+            609
+          ],
+          "sha256": "c5eb33ec7eacbb0dbf2d79c7c725fe79043cb2bd6f82156b682bbadea10c4ced"
+        }
+      ],
+      "rationale": "教師にレッスンの進め方の裁量があっても、契約上の義務の履行として演奏するという具体的な理由を知財高裁も採用した。教師について最高裁が判断したというラベルではない。"
+    },
+    {
+      "id": "H03",
+      "family": "music",
+      "split": "eval",
+      "title": "指導を受けるために弾く生徒と演奏主体",
+      "category": "scope",
+      "sourceType": "pair",
+      "positive": false,
+      "focus": [
+        "P3"
+      ],
+      "reference": [
+        {
+          "doc": "91473",
+          "from": [
+            2,
+            208
+          ],
+          "to": [
+            2,
+            731
+          ],
+          "sha256": "242b522f4453a6b01fe2d0a16b2e53a8f07b6fbef5d8f1ebe2042e0821b0dffd"
+        }
+      ],
+      "rationale": "知財高裁が生徒自身を演奏主体とした理由を、最高裁は生徒の自発性、指導の目的、受講料の性質に照らして是認した。"
+    },
+    {
+      "id": "H04",
+      "family": "roller",
+      "split": "dev",
+      "title": "算定済みの利益に被告製品への寄与率を掛ける",
+      "category": "scope",
+      "sourceType": "pair",
+      "positive": true,
+      "focus": [
+        "P2"
+      ],
+      "reference": [
+        {
+          "doc": "89272",
+          "from": [
+            120,
+            618
+          ],
+          "to": [
+            120,
+            863
+          ],
+          "sha256": "34436e268ec73a373063b4319c59f5d610b923130f898bc766510d73c51e4d01"
+        },
+        {
+          "doc": "89272",
+          "from": [
+            125,
+            0
+          ],
+          "to": [
+            125,
+            339
+          ],
+          "sha256": "5b68f5e0dfd0b37b00a7610fb985e77155d223f78b53181e3e88298d92a2e053"
+        }
+      ],
+      "rationale": "一審は被告製品への寄与率を損害額の独立した乗数にした。知財高裁は原告製品の利益への寄与を利益額側で評価し、別途、被告製品への寄与を理由に減額する根拠を認めなかった。掛け算の筆算の問題ではない。"
+    },
+    {
+      "id": "H05",
+      "family": "roller",
+      "split": "dev",
+      "title": "価格差を理由に販売可能数量を半分にする",
+      "category": "inference",
+      "sourceType": "pair",
+      "positive": false,
+      "focus": [
+        "P3"
+      ],
+      "reference": [
+        {
+          "doc": "89272",
+          "from": [
+            123,
+            0
+          ],
+          "to": [
+            123,
+            467
+          ],
+          "sha256": "f19cb09600826e49b5b5dc888ac0ee46adf15a3ccff8a0bbe8549acbc56ac819"
+        },
+        {
+          "doc": "89272",
+          "from": [
+            124,
+            777
+          ],
+          "to": [
+            124,
+            854
+          ],
+          "sha256": "a8de1b0860340a50f6ced2fff9a78b637830bfd67a2201abe8cfdcab468128e6"
+        }
+      ],
+      "rationale": "知財高裁も価格差を販売できない数量の考慮事情と認め、約半数と評価した。ラベルは価格差と数量の関係に限る。"
+    },
+    {
+      "id": "H06",
+      "family": "roller",
+      "split": "dev",
+      "title": "追加販売に対応する供給能力",
+      "category": "inference",
+      "sourceType": "pair",
+      "positive": false,
+      "focus": [
+        "P2"
+      ],
+      "reference": [
+        {
+          "doc": "89272",
+          "from": [
+            121,
+            659
+          ],
+          "to": [
+            121,
+            843
+          ],
+          "sha256": "2d8c20f3b91bef77b26d796b3240ecc82f32398288d377126dad488b59e8f63a"
+        }
+      ],
+      "rationale": "知財高裁も月ごとの余剰供給能力と必要な追加数量を比較し、供給可能との結論を採用した。公刊資料で伏せられた販売数自体は再推定しない。"
+    },
+    {
+      "id": "H07",
+      "family": "insurance",
+      "split": "eval",
+      "title": "損害額と保険金の上限額のどちらから減額するか",
+      "category": "scope",
+      "sourceType": "recap",
+      "positive": true,
+      "focus": [
+        "P2"
+      ],
+      "reference": [
+        {
+          "doc": "82626",
+          "from": [
+            4,
+            79
+          ],
+          "to": [
+            4,
+            348
+          ],
+          "sha256": "c91116d5f7da25a671105577dfcb0ad1a6f3ed5a68b44ba98c56f82af4b5fd07"
+        },
+        {
+          "doc": "82626",
+          "from": [
+            4,
+            377
+          ],
+          "to": [
+            4,
+            473
+          ],
+          "sha256": "61e36dfed468f8b8fd742a6edd52a10cc71737f8056975e5e20ac8cd060c6356"
+        }
+      ],
+      "rationale": "原審は支払基準による上限額からの減額を使った。最高裁は、この訴訟では損害額と過失割合を用いて算定する必要があるとした。二つの基準の選択が対象。"
+    },
+    {
+      "id": "H08",
+      "family": "accident",
+      "split": "dev",
+      "title": "一部請求で過失相殺を行う順序",
+      "category": "scope",
+      "sourceType": "recap",
+      "positive": false,
+      "focus": [
+        "P1"
+      ],
+      "reference": [
+        {
+          "doc": "51932",
+          "from": [
+            3,
+            230
+          ],
+          "to": [
+            3,
+            361
+          ],
+          "sha256": "81bbf6debd196d9eb8c45b4d1f5671557bb783df823d0d476d43271fe0b1195f"
+        },
+        {
+          "doc": "51932",
+          "from": [
+            3,
+            461
+          ],
+          "to": [
+            3,
+            547
+          ],
+          "sha256": "f98f239503ce472cd4e14cacbc11e64c7a24dc8ee48414b842014ace19c8214b"
+        }
+      ],
+      "rationale": "損害全額を基に過失相殺を先に行うという原審の順序を、最高裁がこの一部請求について明示的に是認した。"
+    },
+    {
+      "id": "H09",
+      "family": "accident",
+      "split": "dev",
+      "title": "請求拡張部分への時効の抗弁",
+      "category": "response",
+      "sourceType": "recap",
+      "positive": false,
+      "focus": [
+        "P1"
+      ],
+      "reference": [
+        {
+          "doc": "51932",
+          "from": [
+            3,
+            28
+          ],
+          "to": [
+            3,
+            230
+          ],
+          "sha256": "7c58f8f8974abcb1fa26472ca91510937d4a0995282eb6837f3ae3b6b3d9fdb5"
+        }
+      ],
+      "rationale": "拡張部分は認容し得る損害額を超えると原審が説明しており、最高裁も時効の抗弁の判断は不要と明言した。独立した実体判断がないことを応答漏れと数えない例。"
+    },
+    {
+      "id": "H10",
+      "family": "bill",
+      "split": "eval",
+      "title": "解除条件を故意に成就させたとの再抗弁",
+      "category": "response",
+      "sourceType": "recap",
+      "positive": true,
+      "focus": [
+        "P2"
+      ],
+      "reference": [
+        {
+          "doc": "62396",
+          "from": [
+            2,
+            312
+          ],
+          "to": [
+            2,
+            350
+          ],
+          "sha256": "d5bce92c29023e6ba4ee60db336e7138bc2d90b71332f838cffd7dee64bf8be9"
+        },
+        {
+          "doc": "62396",
+          "from": [
+            2,
+            350
+          ],
+          "to": [
+            2,
+            406
+          ],
+          "sha256": "c8dad23714caa1e48ade212363b74d083c16de84b9acb3806053433db6a12f4f"
+        },
+        {
+          "doc": "62396",
+          "from": [
+            2,
+            406
+          ],
+          "to": [
+            2,
+            487
+          ],
+          "sha256": "75b8d9254e34f5a9ce26a6f46caee46482c9882b9cc66aef0a0f872f33f0ec4d"
+        }
+      ],
+      "rationale": "最高裁は、原審が解除条件成就の抗弁を採りながら、その成就を相手方が故意に作出したという再抗弁を判断しなかったと特定した。民訴法上の上告事由としての理由不備に当たるかは別問題。"
+    },
+    {
+      "id": "H11",
+      "family": "land",
+      "split": "eval",
+      "title": "分譲による回収計画を法的保護に値する利益とする推論",
+      "category": "scope",
+      "sourceType": "recap",
+      "positive": true,
+      "focus": [
+        "P2"
+      ],
+      "reference": [
+        {
+          "doc": "92441",
+          "from": [
+            3,
+            791
+          ],
+          "to": [
+            4,
+            164
+          ],
+          "sha256": "2645c9df65a385eb4b47698cf336d27ff657351cf5bc2a16fcf285c26dc778fa"
+        },
+        {
+          "doc": "92441",
+          "from": [
+            4,
+            164
+          ],
+          "to": [
+            4,
+            455
+          ],
+          "sha256": "ad6aec3799ab718c5eb0ad7c4f3a6b1b556c50d225095df0a8cde83a63f88fbe"
+        }
+      ],
+      "rationale": "原審が債権回収への期待を保護される利益とした点について、最高裁多数意見は、計画の実現に必要な土地所有者の協力を得られる状況を欠くとした。反対意見があり、多数意見を参照する。"
+    },
+    {
+      "id": "H12",
+      "family": "nagoya",
+      "split": "eval",
+      "title": "不審な依頼から荷物の内容の認識を推認する",
+      "category": "inference",
+      "sourceType": "recap",
+      "positive": true,
+      "focus": [
+        "P2"
+      ],
+      "reference": [
+        {
+          "doc": "90894",
+          "from": [
+            7,
+            626
+          ],
+          "to": [
+            8,
+            177
+          ],
+          "sha256": "c7fc508ea5d1437a12f10699b01cc7aa60f36ed4e31c008c46dcc98075b84ac1"
+        },
+        {
+          "doc": "90894",
+          "from": [
+            8,
+            177
+          ],
+          "to": [
+            8,
+            223
+          ],
+          "sha256": "2cdd45cd36b41628fc0b1a7a20f71eff244b75a438891f43c0d1251cc3ba5e6f"
+        }
+      ],
+      "rationale": "何らかの不自然さに気付いたことと、違法薬物の可能性を認識したことの間に、ほかの説明が残ると名古屋高裁が指摘した。"
+    },
+    {
+      "id": "H13",
+      "family": "demeanor",
+      "split": "dev",
+      "title": "逮捕時に驚かなかった態度と弁解の信用性",
+      "category": "inference",
+      "sourceType": "recap",
+      "positive": true,
+      "focus": [
+        "P1",
+        "P2"
+      ],
+      "reference": [
+        {
+          "doc": "81993",
+          "from": [
+            11,
+            177
+          ],
+          "to": [
+            11,
+            292
+          ],
+          "sha256": "65527710dd003cb1c06b7c99cdd3f44d3da1bcdc0c48313c6bad8ae8cbe475f0"
+        }
+      ],
+      "rationale": "原審が挙げた複数の信用性判断の事情のうち、逮捕時の言動を採点する。最高裁はその態度は違法薬物の認識がなかったという説明とも両立すると指摘した。"
+    },
+    {
+      "id": "H14",
+      "family": "farmland",
+      "split": "eval",
+      "title": "取消訴訟と無効確認の区別を踏まえた委任の利益",
+      "category": "scope",
+      "sourceType": "recap",
+      "positive": false,
+      "focus": [
+        "P1"
+      ],
+      "reference": [
+        {
+          "doc": "77587",
+          "from": [
+            1,
+            354
+          ],
+          "to": [
+            1,
+            385
+          ],
+          "sha256": "d00067270a93d43845f23fd816bbcda54a73cfd60ce48dd59b88772fb331b2fa"
+        },
+        {
+          "doc": "77587",
+          "from": [
+            1,
+            385
+          ],
+          "to": [
+            1,
+            578
+          ],
+          "sha256": "64b1956aec4716ae1c0f947bcc278b1c480f0da996800e43af06c64f44c365bf"
+        }
+      ],
+      "rationale": "受任者が実際に提起した訴えの内容と出訴期間を踏まえた原審の判断を、最高裁は記録に照らして明示的に是認した。"
+    },
+    {
+      "id": "H15",
+      "family": "roller",
+      "split": "dev",
+      "title": "弁護士費用の考慮事情が書かれているか",
+      "category": "grounding",
+      "sourceType": "control",
+      "positive": false,
+      "focus": [
+        "P2"
+      ],
+      "reference": [
+        {
+          "doc": "89272",
+          "from": [
+            125,
+            515
+          ],
+          "to": [
+            125,
+            610
+          ],
+          "sha256": "ca0d21c7f82b9d0345d1cba6d6ebe297b45a897b7387ee5ba590615e466649f1"
+        }
+      ],
+      "rationale": "認容額、訴訟の難易度、差止請求の認容が同じ文に明記されている。「算定の考慮事情が一つも示されない」という指摘に対する陰性対照。5000万円が一意に導けるかは採点しない。"
+    },
+    {
+      "id": "H16",
+      "family": "insurance",
+      "split": "eval",
+      "title": "過失相殺後の金額と既払額の対応",
+      "category": "grounding",
+      "sourceType": "control",
+      "positive": false,
+      "focus": [
+        "P2"
+      ],
+      "reference": [
+        {
+          "doc": "82626",
+          "from": [
+            4,
+            204
+          ],
+          "to": [
+            4,
+            348
+          ],
+          "sha256": "8f8da14fe36800a488b6edc55c1a0ca5712dec70a133c68f7d73976046ea8b57"
+        },
+        {
+          "doc": "82626",
+          "from": [
+            4,
+            377
+          ],
+          "to": [
+            4,
+            473
+          ],
+          "sha256": "61e36dfed468f8b8fd742a6edd52a10cc71737f8056975e5e20ac8cd060c6356"
+        }
+      ],
+      "rationale": "7500万円の2割と既払額1500万円が一致する。控除後の金額が本文の数値とつながるかを確認する陰性対照。"
+    },
+    {
+      "id": "H17",
+      "family": "music",
+      "split": "eval",
+      "title": "教師に裁量があるという主張への応答の有無",
+      "category": "response",
+      "sourceType": "control",
+      "positive": false,
+      "focus": [
+        "P1"
+      ],
+      "reference": [
+        {
+          "doc": "89632",
+          "from": [
+            53,
+            756
+          ],
+          "to": [
+            54,
+            114
+          ],
+          "sha256": "fec8ac036134abd4e8be9eb53a33e181912367e50718bdb51a2506aca7e185c6"
+        },
+        {
+          "doc": "89632",
+          "from": [
+            54,
+            114
+          ],
+          "to": [
+            54,
+            136
+          ],
+          "sha256": "33b6de65df79f515f4fd72d9b9baeaead26a3803662178edb4b1e38b190e7b53"
+        }
+      ],
+      "rationale": "教師の裁量に関する主張に対し、一審は指導契約上の義務との関係を説明している。「応答が記されていない」という指摘に対する対照。"
+    }
+  ]
+}

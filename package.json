@@ -1,0 +1,19 @@
+{
+  "name": "handoku-audit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Source-grounded, post-hoc reasoning audit for Japanese court judgments.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:lean": "node scripts/check-lean.mjs",
+    "benchmark": "node benchmark/cli.mjs run",
+    "benchmark:replay": "node benchmark/cli.mjs replay",
+    "benchmark:score": "node benchmark/cli.mjs score",
+    "benchmark:verify": "node benchmark/cli.mjs verify",
+    "benchmark:report": "node benchmark/cli.mjs report"
+  }
+}
